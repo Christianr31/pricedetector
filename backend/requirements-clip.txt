@@ -1,0 +1,4 @@
+# Optional ML stack for live CLIP inference.
+# Use this only in a Python 3.10-3.12 environment where PyTorch wheels are available.
+transformers>=4.44.0
+torch>=2.4.0
